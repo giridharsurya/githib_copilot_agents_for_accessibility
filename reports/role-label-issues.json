@@ -1,0 +1,58 @@
+[
+  {
+    "element": "<a href=\"#\" id=\"about-link\">About</a>",
+    "role-label": "Link with href='#' functions as menu trigger but lacks role='button', aria-haspopup, aria-expanded. Semantic mismatch between visual behavior and ARIA role."
+  },
+  {
+    "element": "<a href=\"#\" id=\"academics-link\">Academics</a>",
+    "role-label": "Link with href='#' functions as menu trigger but lacks role='button', aria-haspopup, aria-expanded. Semantic mismatch between visual behavior and ARIA role."
+  },
+  {
+    "element": "<a href=\"#\" id=\"admissions-link\">Admissions</a>",
+    "role-label": "Link with href='#' functions as menu trigger but lacks role='button', aria-haspopup, aria-expanded. Semantic mismatch between visual behavior and ARIA role."
+  },
+  {
+    "element": "<a href=\"#\" id=\"visitors-link\">Visitors</a>",
+    "role-label": "Link with href='#' functions as menu trigger but lacks role='button', aria-haspopup, aria-expanded. Semantic mismatch between visual behavior and ARIA role."
+  },
+  {
+    "element": "<input type=\"text\" name=\"name\">",
+    "role-label": "Form input field lacks programmatically associated label. No label element or aria-label."
+  },
+  {
+    "element": "<input type=\"text\" name=\"email\">",
+    "role-label": "Form input field lacks programmatically associated label. No label element or aria-label."
+  },
+  {
+    "element": "<input type=\"text\" name=\"country\">",
+    "role-label": "Form input field lacks programmatically associated label. No label element or aria-label."
+  },
+  {
+    "element": "<input type=\"text\" name=\"captcha\">",
+    "role-label": "Form input field lacks programmatically associated label. No label element or aria-label."
+  },
+  {
+    "element": "<input id=\"submit\" type=\"submit\" name=\"submit\" value=\"Submit\">",
+    "role-label": "Submit button accessible name unclear. Value attribute not reliably exposed as accessible name."
+  },
+  {
+    "element": "<img src=\"images/carousel/slide1.jpg\">",
+    "role-label": "Image element lacks alt attribute. Cannot convey image content to screen reader users."
+  },
+  {
+    "element": "<img src=\"images/carousel/slide2.jpg\">",
+    "role-label": "Image element lacks alt attribute. Cannot convey image content to screen reader users."
+  },
+  {
+    "element": "<img src=\"images/carousel/slide3.jpg\">",
+    "role-label": "Image element lacks alt attribute. Cannot convey image content to screen reader users."
+  },
+  {
+    "element": "<img src=\"images/carousel/slide4.jpg\">",
+    "role-label": "Image element lacks alt attribute. Cannot convey image content to screen reader users."
+  },
+  {
+    "element": "<img src=\"images/captcha.png\">",
+    "role-label": "CAPTCHA image lacks alt attribute and accessible description. CAPTCHA text unreadable to screen reader users."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "element": "<div class=\"caption\">A modern shool</div>",
+    "missing-heading": "Element has significantly large font size (40px) and visually appears as a heading/caption above the carousel, but is coded as a generic <div> without role=\"heading\" or semantic <h1>-<h6> tag. Cannot be identified as a heading by screen reader users."
+  },
+  {
+    "element": "<div class=\"heading\">Welcome!</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  },
+  {
+    "element": "<div class=\"heading\">Bienvenido!</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  },
+  {
+    "element": "<div class=\"heading\">Can you spot the barriers?</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  },
+  {
+    "element": "<div class=\"heading\">AU Enrollment Trends</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  },
+  {
+    "element": "<div class=\"heading\">AU Video</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  },
+  {
+    "element": "<div class=\"heading\">Apply Now!</div>",
+    "missing-heading": "Element visually styled as a prominent section heading with font-size 25.6px and class=\"heading\", but is coded as generic <div> without semantic heading role or tag. Not programmatically announced as a heading."
+  }
+]

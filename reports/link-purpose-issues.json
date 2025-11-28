@@ -1,0 +1,30 @@
+[
+  {
+    "element": "<a href=\"#\" id=\"about-link\">About</a>",
+    "link-purpose": "Link with href='#' displays accessible name as 'About' but functions as a menu trigger that opens a submenu. The link purpose is unclear - user cannot determine from link text alone that activating it will open a submenu rather than navigate to an 'About' page. Missing aria-haspopup and aria-expanded attributes."
+  },
+  {
+    "element": "<a href=\"#\" id=\"academics-link\">Academics</a>",
+    "link-purpose": "Link with href='#' displays accessible name as 'Academics' but functions as a menu trigger that opens a submenu. The link purpose is unclear - user cannot determine from link text alone that activating it will open a submenu rather than navigate to an 'Academics' page. Missing aria-haspopup and aria-expanded attributes."
+  },
+  {
+    "element": "<a href=\"#\" id=\"admissions-link\">Admissions</a>",
+    "link-purpose": "Link with href='#' displays accessible name as 'Admissions' but functions as a menu trigger that opens a submenu. The link purpose is unclear - user cannot determine from link text alone that activating it will open a submenu rather than navigate to an 'Admissions' page. Missing aria-haspopup and aria-expanded attributes."
+  },
+  {
+    "element": "<a href=\"#\" id=\"visitors-link\">Visitors</a>",
+    "link-purpose": "Link with href='#' displays accessible name as 'Visitors' but functions as a menu trigger that opens a submenu. The link purpose is unclear - user cannot determine from link text alone that activating it will open a submenu rather than navigate to a 'Visitors' page. Missing aria-haspopup and aria-expanded attributes."
+  },
+  {
+    "element": "<a href=\"info.html\">click here</a>",
+    "link-purpose": "Generic link text 'click here' does not describe the link purpose. While preceding context mentions 'to see a list of all known issues', the link text alone is non-descriptive. User out of context cannot determine what will happen when this link is activated."
+  },
+  {
+    "element": "<a href=\"after.html\">click here</a>",
+    "link-purpose": "Generic link text 'click here' does not describe the link purpose. While preceding context mentions 'to see a more accessible version of this same page', the link text alone is non-descriptive. User out of context cannot determine what will happen when this link is activated."
+  },
+  {
+    "element": "<a href=\"cheatsheet.html\">click here</a>",
+    "link-purpose": "Generic link text 'click here' does not describe the link purpose. While preceding context mentions 'For a cheat sheet of accessibility issues', the link text alone is non-descriptive. User out of context cannot determine what will happen when this link is activated."
+  }
+]

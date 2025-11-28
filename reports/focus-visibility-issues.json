@@ -1,0 +1,126 @@
+[
+  {
+    "element": "<a href=\"#\">About</a>",
+    "focus-visibility": "No visible focus indicator. Element has no outline (0px none), no box-shadow, no border change, and no background-color change when focused. Does not meet any of the focus verification requirements."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=News\">News</a>",
+    "focus-visibility": "No visible focus indicator. Submenu link lacks all focus visual indicators - no outline, box-shadow, border, or background change. Cannot be distinguished as focused."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Governance\">Governance</a>",
+    "focus-visibility": "No visible focus indicator. Submenu link does not provide any visual change on focus - missing outline, box-shadow, border modification, or background-color change."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Diversity\">Diversity</a>",
+    "focus-visibility": "No visible focus indicator. Dropdown submenu item has no visible focus feedback - outline is 0px, box-shadow is none, no border or background change."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Contact%20Us\">Contact Us</a>",
+    "focus-visibility": "No visible focus indicator. Submenu link from 'About' dropdown lacks focus styling - outline is 0px none, no box-shadow, no visual distinction on focus."
+  },
+  {
+    "element": "<a href=\"#\">Academics</a>",
+    "focus-visibility": "No visible focus indicator. Secondary navigation link lacks visible focus - no outline, box-shadow, border, or background change when focused."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Degree%20Programs\">Degree Programs</a>",
+    "focus-visibility": "No visible focus indicator. Submenu item under Academics lacks all visual focus indicators - outline none, box-shadow none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=AU%20Faculty\">AU Faculty</a>",
+    "focus-visibility": "No visible focus indicator. Submenu link provides no visual feedback on keyboard focus - outline and box-shadow both none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Distance%20Learning\">Distance Learning</a>",
+    "focus-visibility": "No visible focus indicator. Academics submenu item has no visible focus state - no outline, box-shadow, border, or background color change."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Libraries\">Libraries</a>",
+    "focus-visibility": "No visible focus indicator. Submenu link from Academics menu lacks keyboard focus visualization - all focus indicators (outline, box-shadow, border) are absent."
+  },
+  {
+    "element": "<a href=\"#\">Admissions</a>",
+    "focus-visibility": "No visible focus indicator. Top-level secondary navigation link lacks visible focus feedback - outline is 0px, box-shadow is none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Undergraduate\">Undergraduate</a>",
+    "focus-visibility": "No visible focus indicator. Admissions submenu link has no visible focus state - outline is 0px none, box-shadow is none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Graduate\">Graduate</a>",
+    "focus-visibility": "No visible focus indicator. Admissions submenu item provides no keyboard focus feedback - outline and box-shadow both absent."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Tuition\">Tuition</a>",
+    "focus-visibility": "No visible focus indicator. Admissions submenu link lacks any visible focus indication - outline 0px, box-shadow none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Financial%20Aid\">Financial Aid</a>",
+    "focus-visibility": "No visible focus indicator. Admissions dropdown item provides no visual feedback when focused via keyboard."
+  },
+  {
+    "element": "<a href=\"#\">Visitors</a>",
+    "focus-visibility": "No visible focus indicator. Secondary navigation link lacks visible focus - outline is 0px none, box-shadow is none."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Events\">Events</a>",
+    "focus-visibility": "No visible focus indicator. Visitors submenu link provides no visible keyboard focus indicator."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Campus_Map\">Campus Map</a>",
+    "focus-visibility": "No visible focus indicator. Visitors dropdown item has no visible focus state when keyboard focused."
+  },
+  {
+    "element": "<a href=\"somepage.html?ref=Parking\">Parking</a>",
+    "focus-visibility": "No visible focus indicator. Visitors submenu link lacks keyboard focus visualization."
+  },
+  {
+    "element": "<a href=\"info.html\">click here</a>",
+    "focus-visibility": "No visible focus indicator. Content link in paragraph lacks focus feedback - outline 0px none, box-shadow none."
+  },
+  {
+    "element": "<a href=\"after.html\">click here</a>",
+    "focus-visibility": "No visible focus indicator. Content link lacks visible focus indication when keyboard focused."
+  },
+  {
+    "element": "<a href=\"cheatsheet.html\">click here</a>",
+    "focus-visibility": "No visible focus indicator. Content link provides no visual feedback on keyboard focus."
+  },
+  {
+    "element": "<input type=\"text\" name=\"name\">",
+    "focus-visibility": "No visible focus indicator. Name form field has no visible outline or box-shadow when focused - outline is 0px none."
+  },
+  {
+    "element": "<input type=\"text\" name=\"email\">",
+    "focus-visibility": "No visible focus indicator. Email input lacks keyboard focus feedback - outline 0px none, box-shadow none."
+  },
+  {
+    "element": "<input type=\"text\" name=\"country\">",
+    "focus-visibility": "No visible focus indicator. Country form field provides no visual change on keyboard focus."
+  },
+  {
+    "element": "<input type=\"checkbox\">",
+    "focus-visibility": "No visible focus indicator. Checkbox fields lack visible focus state - outline 0px, box-shadow none. Applies to all six major checkboxes (Computer Science, Engineering, Economics, Physics, Psychology, Spanish)."
+  },
+  {
+    "element": "<input type=\"text\" name=\"captcha\">",
+    "focus-visibility": "No visible focus indicator. Security/CAPTCHA input field has no visible focus feedback."
+  },
+  {
+    "element": "<button type=\"submit\">Submit</button>",
+    "focus-visibility": "No visible focus indicator. Submit button lacks keyboard focus visualization - outline is 0px none, box-shadow is none."
+  },
+  {
+    "element": "<a href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons License</a>",
+    "focus-visibility": "No visible focus indicator. Footer link provides no visual feedback when keyboard focused."
+  },
+  {
+    "element": "<a href=\"http://washington.edu/accesscomputing/AU\">University of Washington</a>",
+    "focus-visibility": "No visible focus indicator. Footer link lacks visible focus indication on keyboard focus."
+  },
+  {
+    "element": "<a href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>",
+    "focus-visibility": "No visible focus indicator. Footer license link provides no visible keyboard focus feedback."
+  }
+]

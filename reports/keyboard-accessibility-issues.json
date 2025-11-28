@@ -1,0 +1,18 @@
+[
+  {
+    "element": "<li data-slide=\"0\" class=\"active\"></li>",
+    "keyboard-accessibility": "Carousel slide button is not keyboard accessible. Has cursor:pointer styling indicating interactivity but no tabindex attribute to make it focusable via keyboard Tab navigation. Cannot be reached or activated using keyboard alone."
+  },
+  {
+    "element": "<li data-slide=\"1\"></li>",
+    "keyboard-accessibility": "Carousel slide button is not keyboard accessible. Has cursor:pointer styling indicating interactivity but no tabindex attribute to make it focusable via keyboard Tab navigation. Cannot be reached or activated using keyboard alone."
+  },
+  {
+    "element": "<li data-slide=\"2\"></li>",
+    "keyboard-accessibility": "Carousel slide button is not keyboard accessible. Has cursor:pointer styling indicating interactivity but no tabindex attribute to make it focusable via keyboard Tab navigation. Cannot be reached or activated using keyboard alone."
+  },
+  {
+    "element": "<li data-slide=\"3\"></li>",
+    "keyboard-accessibility": "Carousel slide button is not keyboard accessible. Has cursor:pointer styling indicating interactivity but no tabindex attribute to make it focusable via keyboard Tab navigation. Cannot be reached or activated using keyboard alone."
+  }
+]

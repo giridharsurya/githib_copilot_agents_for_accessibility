@@ -1,0 +1,6 @@
+[
+  {
+    "element": "PAGE-WIDE",
+    "heading-level": "CRITICAL: No programmatic headings (h1-h6 or role=\"heading\") found anywhere on the page. The page is entirely missing semantic heading structure. This makes it impossible for screen reader users to navigate the page structure or understand the document outline. While 7 visual headings exist (Welcome, Bienvenido, Can you spot the barriers?, AU Enrollment Trends, AU Video, Apply Now, and carousel caption), none are marked up as semantic headings."
+  }
+]
